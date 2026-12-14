@@ -1,0 +1,18 @@
+{
+  "name": "liais",
+  "displayName": "Liais",
+  "version": "1.0.0",
+  "description": "Chasseur immobilier Paris & Petite Couronne : connecte le serveur MCP Liais (estimations M4 à la parcelle, annonces d'agences, veilles par polygone et favoris) avec une skill d'analyse et de veille quotidienne.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Fais-moi mon brief du jour sur mes veilles Liais (nouveautés, baisses de prix et biens non vus)",
+    "Compare mes favoris Liais et dis-moi lesquels valent vraiment une visite cette semaine",
+    "Estime cette adresse et dis-moi si le prix demandé est sous le marché M4"
+  ],
+  "author": {
+    "name": "François Massot",
+    "url": "https://liais.fr"
+  },
+  "homepage": "https://liais.fr/api",
+  "repository": "https://github.com/fmassot/liais-plugin"
+}
