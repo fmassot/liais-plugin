@@ -2,8 +2,19 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.fmassot/liais",
   "title": "Liais — Paris & Grand Paris Real Estate",
-  "description": "Search Paris & Petite Couronne real estate listings compared to M4 parcel valuations (DVF + BDNB + DPE), check saved watch polygons, daily price drops, and favorites via read-only OAuth 2.1 MCP.",
+  "description": "Paris & Grand Paris real estate search, M4 parcel valuations (DVF/DPE), watches & price drops.",
   "websiteUrl": "https://liais.fr",
+  "icons": [
+    {
+      "src": "https://liais.fr/icon-192.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    },
+    {
+      "src": "https://liais.fr/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
   "repository": {
     "url": "https://github.com/fmassot/liais-plugin",
     "source": "github"
