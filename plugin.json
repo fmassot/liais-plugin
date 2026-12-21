@@ -1,8 +1,8 @@
 {
   "name": "liais",
   "displayName": "Liais",
-  "version": "1.0.0",
-  "description": "Chasseur immobilier Paris & Petite Couronne : connecte le serveur MCP Liais (estimations M4 à la parcelle, annonces d'agences, veilles par polygone et favoris) avec une skill d'analyse et de veille quotidienne.",
+  "version": "1.1.0",
+  "description": "Agent immobilier IA pour Paris & Petite Couronne : serveur MCP Liais (estimations M4 à la parcelle, actes DVF, annonces géolocalisées, veilles) + skills Pro Agence et Chasseur.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
     "Fais-moi mon brief du jour sur mes veilles Liais (nouveautés, baisses de prix et biens non vus)",

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "liais-plugin",
+  "description": "Marketplace officiel du plugin Liais (liais.fr) — Intelligence immobilière Paris & Petite Couronne.",
+  "owner": {
+    "name": "François Massot",
+    "url": "https://liais.fr"
+  },
+  "plugins": [
+    {
+      "name": "liais",
+      "source": "./",
+      "description": "Agent immobilier IA Paris & Petite Couronne : biens en vente géolocalisés, diagnostic portefeuille agence, études vendeurs M4+/DVF et chasseur acheteur.",
+      "version": "1.1.0",
+      "author": {
+        "name": "François Massot",
+        "url": "https://liais.fr"
+      },
+      "homepage": "https://liais.fr/pro",
+      "repository": "https://github.com/fmassot/liais-plugin",
+      "category": "productivity",
+      "keywords": [
+        "immobilier",
+        "paris",
+        "dvf",
+        "estimation",
+        "proptech",
+        "liais"
+      ]
+    }
+  ]
+}

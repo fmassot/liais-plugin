@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "liais": {
+      "type": "http",
+      "url": "https://liais.fr/mcp"
+    }
+  }
+}
