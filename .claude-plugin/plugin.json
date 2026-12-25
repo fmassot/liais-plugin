@@ -1,7 +1,7 @@
 {
   "name": "liais",
-  "version": "1.1.0",
-  "description": "Agent immobilier IA pour Paris & Petite Couronne (75, 92, 93, 94) : estimations M4 à la parcelle, actes DVF, géolocalisation DPE/BAN des annonces concurrentes, diagnostic de portefeuille agence et chasseur acheteur.",
+  "version": "1.2.0",
+  "description": "Agent immobilier IA pour Paris & Petite Couronne (75, 92, 93, 94) : études de prix M4+/DVF à la parcelle, détail et analyse visuelle des annonces concurrentes, diagnostic de portefeuille agence et chasseur acheteur.",
   "author": {
     "name": "François Massot",
     "url": "https://liais.fr"
