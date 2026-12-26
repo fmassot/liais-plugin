@@ -1,10 +1,11 @@
 {
   "name": "liais",
   "displayName": "Liais",
-  "version": "1.2.0",
-  "description": "Agent immobilier IA pour Paris & Petite Couronne : serveur MCP Liais v1.2 (10 outils, études M4+/DVF, annonces géolocalisées avec analyse visuelle, veilles) + skills Pro Agence et Chasseur.",
+  "version": "1.3.0",
+  "description": "Agent immobilier IA pour Paris & Petite Couronne : serveur MCP Liais (11 outils, études M4+/DVF, annonces géolocalisées avec analyse visuelle, veilles) + skills Pro Agence et Chasseur.",
   "logo": "assets/logo.svg",
   "suggestedPrompts": [
+    "Je cherche un appartement de 3 pièces de plus de 50 m², 2 chambres, lumineux, à moins de 500 000 € dans le secteur de Chevaleret",
     "Fais-moi mon brief du jour sur mes veilles Liais (nouveautés, baisses de prix et biens non vus)",
     "Compare mes favoris Liais et dis-moi lesquels valent vraiment une visite cette semaine",
     "Estime cette adresse et dis-moi si le prix demandé est sous le marché M4"
