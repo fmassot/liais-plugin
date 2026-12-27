@@ -45,7 +45,7 @@ Ton objectif : **vélocité d'exécution, rigueur des chiffres et impact direct 
 ### 3. Préparer une étude vendeur avant RDV (`/liais:etude`)
 1. Appelle `estimate_property({ address, surface, price: <prix_vendeur_si_donne>, price_includes_fees: <true_si_FAI>, floor, dpe, condition, exterior_m2, notes })`.
 2. Si l'utilisateur souhaite comparer la concurrence au-delà de 600 m, complète avec `search_listings({ cp: "<code_postal>", min_surface: <surface*0.75>, max_surface: <surface*1.25>, precision: "street", limit: 15 })`.
-3. Restitue une **étude prête pour le rendez-vous vendeur** en 4 blocs nets (sans recopier inutilement la fiche si l'interface `etude-v2` est déjà affichée) :
+3. Restitue une **étude prête pour le rendez-vous vendeur** en 4 blocs nets (sans recopier inutilement la fiche si l'interface `etude-v3` est déjà affichée) :
    - **Juste prix M4+ (net vendeur) :** `estimate.value_eur`, fourchette `low_eur`–`high_eur`, détail `price_lines`, et éventuels points à affiner (`to_refine`).
    - **Preuves notariales DVF :** ventes signées dans l'immeuble et autour (`signed_sales`).
    - **Positionnement du prix envisagé (`asked`) :** écart en € et % face à l'estimation (avec distinction net vendeur / FAI).

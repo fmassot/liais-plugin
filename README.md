@@ -46,4 +46,4 @@ agy plugin install https://github.com/fmassot/liais-plugin
 - `check_new_matches` — nouveautés du jour, baisses de prix et biens non vus
 - `get_my_favorites` — vos favoris et shortlist enrichis en direct (`status: "active"` / `"expired"`, baisse de prix)
 
-Documentation complète : [liais.fr/pro](https://liais.fr/pro) · [liais.fr/api](https://liais.fr/api)
+Documentation complète : [liais.fr/pro](https://liais.fr/pro) · [liais.fr/doc](https://liais.fr/doc)
