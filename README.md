@@ -32,18 +32,20 @@ Commandes disponibles dès l'installation :
 agy plugin install https://github.com/fmassot/liais-plugin
 ```
 
-## Outils MCP inclus (`https://liais.fr/mcp`, 11 outils)
+## Outils MCP inclus (`https://liais.fr/mcp`, 13 outils)
 
 - `estimate_property` — étude de prix M4+ d'un appartement (net vendeur, fourchette, détail du calcul, ventes signées DVF, biens comparables autour, lien `/etude/:id` et `/vendre`)
 - `get_study` — rouvre une étude de prix existante (`/etude/:id`)
 - `set_study_visibility` — bascule une étude entre `private` et `public` avant partage client
-- `search_listings` — recherche affichée en carte et en liste, par `place` (station, quartier, commune, rue), `home_type`, `bright`, `watch_name`, `polygon`, `arr`/`arrs` (75/92/93/94), `cp`, `agency` (incl. co-mandats `also_at`), `bbox`, `rooms`, `good_dpe`, `price_drop`, `below_market`, `new_only` et tri `deal`
+- `search_listings` — recherche affichée en carte et en liste parmi les annonces actives ou retirées, par `place` (station, quartier, commune, rue), `home_type`, `bright`, `watch_name`, `polygon`, `arr`/`arrs` (75/92/93/94), `cp`, `agency` (incl. co-mandats `also_at`), `bbox`, `rooms`, `good_dpe`, `price_drop`, `below_market`, `new_only`, cycle de vie (`status`: `active` | `under_offer` | `sold` | `expired` | `inactive` | `all`, `removed_since`, `removed_before`) et tri (`deal`, `removed_desc`, etc.). Chaque bien porte un identifiant stable `id` (`lst_...`) et `days_on_market`.
 - `create_alert` — enregistre la recherche et active son alerte, après l'accord de la personne
-- `get_listing` — détail complet d'une annonce par URL (galerie photos, analyse visuelle IA, co-mandats `also_at`, données immeuble BDNB, statut actif ou expiré)
+- `get_listing` — détail complet d'une annonce par identifiant stable `id` (`lst_...`) ou par `url` (galerie photos, analyse visuelle IA, co-mandats `also_at`, données immeuble BDNB, statut `active`/`under_offer`/`sold`/`expired`, `removed_at` et `days_on_market`)
 - `search_agencies` — annuaire des agences résidentielles locales indépendantes, avec statistiques de portefeuille actif (`include_stats: true`)
 - `get_market_stats` — prix médians au m² par arrondissement de Paris (1–20), département (75, 92, 93, 94) et commune de Petite Couronne (`dept`, `commune`)
 - `list_my_watches` — vos recherches sauvegardées, polygones exacts et liens `/acheter?recherche=...`
-- `check_new_matches` — nouveautés du jour, baisses de prix et biens non vus
-- `get_my_favorites` — vos favoris et shortlist enrichis en direct (`status: "active"` / `"expired"`, baisse de prix)
+- `check_new_matches` — nouveautés du jour, baisses de prix et biens non vus (avec `id` `lst_...` et `days_on_market`)
+- `get_my_favorites` — vos favoris et shortlist enrichis en direct (`id`, statut `active` / `under_offer` / `sold` / `expired`, `removed_at`, `days_on_market`, baisse de prix)
+- `prepare_visit` — propose des créneaux et rédige le message de demande de visite d'un bien (par `id` ou `url`), sans rien envoyer
+- `request_visit` — envoie la demande de visite à l'agence (`via: "liais"`) ou note qu'elle est partie (`via: "me"`), après l'accord explicite de la personne sur le message montré par `prepare_visit`
 
-Documentation complète : [liais.fr/pro](https://liais.fr/pro) · [liais.fr/doc](https://liais.fr/doc)
+Documentation complète (REST `GET /api/v1/listings/{id}` & MCP) : [liais.fr/pro](https://liais.fr/pro) · [liais.fr/doc](https://liais.fr/doc)
